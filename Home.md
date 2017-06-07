@@ -1,13 +1,16 @@
-### Azure Storage Simplified
-- Queues/Blobs/Table Storage
-- Azure Storage Resources
-- Mockable for dependancy injection and testing
-- Plugs into the [King.Service](https://github.com/jefking/King.Service) task framework
-- Prefer async calls where appropriate
+# Contributing
 
-### [NuGet](https://www.nuget.org/packages/King.Azure)
+This project has adopted the [Microsoft Open Source Code of Conduct](https://opensource.microsoft.com/codeofconduct/). For more information see the [Code of Conduct FAQ](https://opensource.microsoft.com/codeofconduct/faq/) or contact [opencode@microsoft.com](mailto:opencode@microsoft.com) with any additional questions or comments.
+
+## Azure Storage Simplified
+- Queues/Blobs/Tables/File Shares
+- Azure Storage Resources
+- Dependancy Injection
+- Mockable for testing
+- Prefer async calls
+- Plugs into the [King.Service](https://github.com/jefking/King.Service) task framework
+
+## [NuGet](https://www.nuget.org/packages/King.Azure)
 ```
 PM> Install-Package King.Azure
 ```
-
-Contributions are always welcome. If you have find any issues, please report them to the [Github Issues Tracker](https://github.com/microsoft/King.Azure/issues).
