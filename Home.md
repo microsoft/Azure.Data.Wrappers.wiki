@@ -10,7 +10,7 @@ This project has adopted the [Microsoft Open Source Code of Conduct](https://ope
 - Prefer async calls
 - Plugs into the [King.Service](https://github.com/jefking/King.Service) task framework
 
-## [NuGet](https://www.nuget.org/packages/King.Azure)
+## [NuGet](https://www.nuget.org/packages/Azure.Data.Wrappers)
 ```
-PM> Install-Package King.Azure
+PM> Install-Package Azure.Data.Wrappers
 ```
